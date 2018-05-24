@@ -1,1 +1,2 @@
-Welcome to the hugo-kvantik wiki!
+Редактирование сайта возможно из-под пользователя [kvantik](https://github.com/kvantik).
+Инструкция по обновлению справа в блоке **Pages**.
